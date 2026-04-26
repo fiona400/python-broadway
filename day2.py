@@ -22,7 +22,7 @@ a = "golria"
 b = "22"
 print(a + b)
 a = "gloria"
-b = 22
+
 print(a * b)
 print("---------------------" * 10)
 a = 222
@@ -34,3 +34,6 @@ print(9 >= 9)
 print(6 <= 1)
 print("hey" == 22)
 print(2 == 22)
+
+a=[11,22,33]
+print(a)
