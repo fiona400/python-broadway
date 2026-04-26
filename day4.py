@@ -39,7 +39,6 @@ print(a)
 # append
 a = [1, 2, 3]
 a.append(5)
-a.append(6)
 print(a)
 
 
@@ -107,3 +106,5 @@ print(b[4], [1])
 item = b[4]
 print(item[1])
 
+a =[1,2,3,4]
+print(a)
