@@ -1,0 +1,18 @@
+locals
+remote
+remote url
+gitignore
+
+sshkey
+public and private Key
+repo
+local repo
+remote repo
+
+
+branch
+
+add
+commit
+push
+pull
